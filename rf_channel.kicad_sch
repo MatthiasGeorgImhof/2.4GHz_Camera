@@ -1,0 +1,573 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "3f17e148-6fda-4ece-9847-59ccef83ffaa")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 86.36 97.155) (xy 93.98 97.155)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10e9f2f4-1fb4-46c6-8b81-f082b02c2eee")
+	)
+	(wire
+		(pts
+			(xy 86.36 84.455) (xy 93.98 84.455)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f9f8304-6c44-49b9-8837-fdaea6e304de")
+	)
+	(wire
+		(pts
+			(xy 86.36 99.695) (xy 93.98 99.695)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84ecbbc1-bec2-475b-8084-bc190663588c")
+	)
+	(wire
+		(pts
+			(xy 86.36 86.995) (xy 93.98 86.995)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bfc36e0-8f2e-44ae-94d8-dc935f92cc63")
+	)
+	(hierarchical_label "VMIX"
+		(shape input)
+		(at 43.18 84.455 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2f0617f2-d5df-4b59-89a3-675eec6dffa6")
+	)
+	(hierarchical_label "OUT2"
+		(shape output)
+		(at 114.3 98.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "43ff6630-68fd-4972-924b-cd0a9b8c4055")
+	)
+	(hierarchical_label "LOIP"
+		(shape input)
+		(at 43.18 93.345 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5aa3e0b1-78ab-471c-9698-eee9225027da")
+	)
+	(hierarchical_label "VANA"
+		(shape input)
+		(at 114.3 84.455 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7833677d-c8f5-4a68-944e-180d4298638a")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 43.18 99.695 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "91211db4-ede3-49eb-ae13-373835b5ffe2")
+	)
+	(hierarchical_label "OUT1"
+		(shape output)
+		(at 114.3 86.995 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a722a9b9-7e31-4d14-bef0-8d090d13df8a")
+	)
+	(hierarchical_label "VLNA"
+		(shape input)
+		(at 43.18 86.995 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b4575fdd-a0a6-4deb-840f-3d1dbff1bcf1")
+	)
+	(hierarchical_label "ENABLE"
+		(shape input)
+		(at 43.18 97.155 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cd03c138-2df2-4fef-b37f-3bfd4d820e94")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 114.3 100.965 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dcbaa487-b016-4a85-b583-be4201cdce15")
+	)
+	(hierarchical_label "LOIN"
+		(shape input)
+		(at 43.18 90.805 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e1a6ac0a-8f5e-43d8-8ebc-e66dccd03654")
+	)
+	(hierarchical_label "VBIAS"
+		(shape input)
+		(at 114.3 92.075 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8e8c11c-6beb-442b-bd29-33250445622a")
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape round)
+		(at 90.17 99.695 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24e8a71b-e578-4721-a528-3c1b2666d3dc")
+		(property "Netclass" "RF"
+			(at 90.8685 98.425 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -113.03 37.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape round)
+		(at 91.44 86.995 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "86e27103-0cd9-439f-90b1-9912c4630947")
+		(property "Netclass" "RF"
+			(at 92.1385 85.725 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -111.76 24.765 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape round)
+		(at 90.17 84.455 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9835c81-c0c6-4dfc-ade7-6027f538b2c7")
+		(property "Netclass" "RF"
+			(at 90.8685 83.185 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -113.03 22.225 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape round)
+		(at 88.9 97.155 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ddeaa493-9430-4aa5-bc5c-14e93c5bbe4a")
+		(property "Netclass" "RF"
+			(at 89.5985 95.885 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -114.3 34.925 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 81.915)
+		(size 43.18 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "65e14137-dd60-4c5d-a80a-9072f0eec075")
+		(property "Sheetname" "Quadrature Demodulator"
+			(at 43.18 81.2034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "quadrature_demodulator.kicad_sch"
+			(at 43.18 102.8196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENABLE" input
+			(at 43.18 97.155 180)
+			(uuid "a81ec3fc-1a2a-4a50-b49c-0da62e3f4820")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 43.18 99.695 180)
+			(uuid "cf8525f6-5885-4573-b197-ed8760bed972")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IHI" output
+			(at 86.36 84.455 0)
+			(uuid "ec03d534-ae24-4962-93a6-0d0fab17b901")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ILO" output
+			(at 86.36 86.995 0)
+			(uuid "00a2104d-edb3-47e3-aaf5-422e30c6bb72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "QHI" output
+			(at 86.36 97.155 0)
+			(uuid "6c222cfa-4022-4c0c-be0f-c685c3101b80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "QLO" output
+			(at 86.36 99.695 0)
+			(uuid "1879d19d-73f1-4b7e-b450-c7c25d97b18d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" input
+			(at 43.18 84.455 180)
+			(uuid "fee60e26-9c0f-4568-9c88-c246a0d40266")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LOIN" input
+			(at 43.18 90.805 180)
+			(uuid "ca5d0641-5d05-411c-8690-c546699cc1cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LOIP" input
+			(at 43.18 93.345 180)
+			(uuid "c51f0594-614f-4c3d-b20c-8b29829f17a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VLNA" input
+			(at 43.18 86.995 180)
+			(uuid "af397dda-880e-4b7e-bc58-0502b207ea09")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "2.4GHz"
+				(path "/cb6b4ccd-e51e-4d85-8b69-90fbcc686e21/5a79fa56-1c1a-433f-9898-555470a96d19"
+					(page "20")
+				)
+				(path "/cb6b4ccd-e51e-4d85-8b69-90fbcc686e21/eb7eb106-0e77-44d2-9e7b-eda1f15f98b0"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 81.915)
+		(size 20.32 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "95212de9-5d53-4e3d-b265-115327cb807b")
+		(property "Sheetname" "OpAmp"
+			(at 93.98 81.2034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "opamp.kicad_sch"
+			(at 93.98 102.8196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" input
+			(at 114.3 100.965 0)
+			(uuid "2f0a96e5-23d0-475b-89ac-6fc0e014e758")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN1N" input
+			(at 93.98 86.995 180)
+			(uuid "bbfa180c-9b96-40ec-bad0-2c19a70a8dd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN1P" input
+			(at 93.98 84.455 180)
+			(uuid "3fdeac61-d3c1-4e93-831c-b3d0dcea01c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2N" input
+			(at 93.98 99.695 180)
+			(uuid "5d0fd82e-a6af-42ce-a434-46cd9ce7a835")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2P" input
+			(at 93.98 97.155 180)
+			(uuid "fba08a3f-9b71-42d9-99a8-eee8a2da7d59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT1" output
+			(at 114.3 86.995 0)
+			(uuid "03fb480c-e79a-4275-845d-321e04e9c6dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT2" output
+			(at 114.3 98.425 0)
+			(uuid "26163dc9-0744-431d-bf8b-e8767f46c8b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBIAS" input
+			(at 114.3 92.075 0)
+			(uuid "1e52643c-6934-459a-a059-48bbda4b3cde")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" input
+			(at 114.3 84.455 0)
+			(uuid "30525c32-6a46-42a4-b9ee-7a9e75e42d04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "2.4GHz"
+				(path "/cb6b4ccd-e51e-4d85-8b69-90fbcc686e21/5a79fa56-1c1a-433f-9898-555470a96d19"
+					(page "19")
+				)
+				(path "/cb6b4ccd-e51e-4d85-8b69-90fbcc686e21/eb7eb106-0e77-44d2-9e7b-eda1f15f98b0"
+					(page "4")
+				)
+			)
+		)
+	)
+)

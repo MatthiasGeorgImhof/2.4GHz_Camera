@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "_Local")(type "KiCad")(uri "${KIPRJMOD}/local/_Local.kicad_sym")(options "")(descr ""))
+  (lib (name "Common")(type "KiCad")(uri "/home/mgi/Data/kicad/Hardware_CSAT/common/Common.kicad_sym")(options "")(descr ""))
+)

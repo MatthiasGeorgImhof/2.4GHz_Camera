@@ -1,0 +1,220 @@
+(footprint "2450BL15B050E_JOT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(tags "2450BL15B0050001E ")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "75680efc-a394-46da-9908-86e83fe4cbb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "2450BL15B050E_JOT"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3941bcd6-e37f-4727-8936-42262d6bca13")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "849ca480-13c6-485d-b267-2f2e9da26053")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b913f4cd-a76f-4a60-aa58-b3d491e6e135")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.8001 1.1811)
+		(end 0.8001 1.1811)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a2e4a68f-1a42-4945-b265-98c77ecb6b70")
+	)
+	(fp_line
+		(start 0.8001 -1.1811)
+		(end -0.8001 -1.1811)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca27d232-4486-4281-ab31-0f4c7340910a")
+	)
+	(fp_circle
+		(center -1.34 -0.72)
+		(end -1.2384 -0.72)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "64d60828-e475-476b-b009-1317b729c326")
+	)
+	(fp_rect
+		(start -1.1 -1.03)
+		(end 1.14 1.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6a60d347-45bc-4536-8b1e-634d531b473d")
+	)
+	(fp_line
+		(start -0.6731 -1.0541)
+		(end -0.6731 1.0541)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "554424db-2a1d-41b6-87cf-0575bf71e3c3")
+	)
+	(fp_line
+		(start -0.6731 1.0541)
+		(end 0.6731 1.0541)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "345c872e-df47-43b7-b84f-b2fe544bee71")
+	)
+	(fp_line
+		(start 0.6731 -1.0541)
+		(end -0.6731 -1.0541)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ed2f7f90-950c-4213-b5bc-4eed113ddb1a")
+	)
+	(fp_line
+		(start 0.6731 1.0541)
+		(end 0.6731 -1.0541)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e9c98bea-4b56-4dee-b4de-b3b2ee27906a")
+	)
+	(fp_arc
+		(start 0.3048 -1.0541)
+		(mid 0 -0.7493)
+		(end -0.3048 -1.0541)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "72b7a13a-86b7-497f-ab93-7b26cf4d1c93")
+	)
+	(fp_circle
+		(center -0.2667 -0.6604)
+		(end -0.1905 -0.6604)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "602721d7-16d8-4e4b-b9e7-f6a14d798e53")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6870dbcb-1a27-4b90-870a-e9789189f0e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.6223 -0.6604)
+		(size 0.7112 0.3556)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "325c24cd-f5fc-48f8-96ce-c6c22fac51fc")
+	)
+	(pad "2" smd rect
+		(at -0.6223 0)
+		(size 0.7112 0.3556)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "66468d59-2268-406b-a6a1-d7821f3c3467")
+	)
+	(pad "3" smd rect
+		(at -0.6223 0.6604)
+		(size 0.7112 0.3556)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "94e0784f-a90c-4a7d-a730-e6cbcfacef33")
+	)
+	(pad "4" smd rect
+		(at 0.6223 0.6604)
+		(size 0.7112 0.3556)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c1af8eaf-38ef-4746-ad1c-78a640edd965")
+	)
+	(pad "5" smd rect
+		(at 0.6223 0)
+		(size 0.7112 0.3556)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e9b08d94-3133-493a-b733-b8250a489ade")
+	)
+	(pad "6" smd rect
+		(at 0.6223 -0.6604)
+		(size 0.7112 0.3556)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "458a4150-9227-4f86-a41a-031b2da7d7d0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/local/step3d/2450BL15B050E_JOT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

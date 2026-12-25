@@ -1,0 +1,116 @@
+(footprint "Circular Patch Antenna 2.45GHz"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fa20e472-2f51-4b63-ac28-945cd7e9378b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Circular Patch Antenna 2.45GHz"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8e75cda4-1b64-453b-a094-e0d25ab013ff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7c30b76-7504-4453-9055-ecfa4dbfb7bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c150ed2-2231-497d-bbda-1a1ff39fa6b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center 0 0)
+		(end 18 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f94205fb-e9a4-4893-86d5-afdab20277ff")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 25 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f0cc8eeb-9e4d-4c5f-8959-0543e49c287b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4b9f918c-11ce-4fd0-9a26-70af7fcf95e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at 0 31.36)
+		(size 1.05 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_rect
+				(start -0.25 -14.92)
+				(end 0.25 -0.5)
+				(width 0.01)
+				(fill yes)
+			)
+			(gr_circle
+				(center 0 -31.36)
+				(end 16.42 -31.36)
+				(width 0.05)
+				(fill yes)
+			)
+		)
+		(uuid "a74d50d1-a802-4d6c-a9be-7498ee82e256")
+	)
+	(embedded_fonts no)
+)
