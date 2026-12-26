@@ -3,6 +3,8 @@
     "3dviewports": [],
     "design_settings": {
       "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
         "apply_defaults_to_fp_fields": false,
         "apply_defaults_to_fp_shapes": false,
         "apply_defaults_to_fp_text": false,
@@ -48,7 +50,23 @@
         "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.0
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.0,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -77,6 +95,7 @@
         "extra_footprint": "warning",
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
@@ -94,6 +113,7 @@
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
@@ -113,9 +133,12 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -155,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -166,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -177,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 1.0,
           "td_maxheight": 2.0,
@@ -517,6 +543,7 @@
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
@@ -530,6 +557,7 @@
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
+        "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
@@ -543,15 +571,16 @@
         "priority": 0,
         "schematic_color": "rgb(0, 132, 132)",
         "track_width": 0.33,
+        "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       }
     ],
     "meta": {
-      "version": 4
+      "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "/MCU/ADC1_IN1": [
         "RF"
@@ -604,42 +633,6 @@
       "/Quadrature Demodulator B/LOIP": [
         "RF"
       ],
-      "/RFChannelA/LOIN": [
-        "RF"
-      ],
-      "/RFChannelA/LOIP": [
-        "RF"
-      ],
-      "/RFChannelA/OpAmp/IN1N": [
-        "RF"
-      ],
-      "/RFChannelA/OpAmp/IN1P": [
-        "RF"
-      ],
-      "/RFChannelA/OpAmp/IN2N": [
-        "RF"
-      ],
-      "/RFChannelA/OpAmp/IN2P": [
-        "RF"
-      ],
-      "/RFChannelB/LOIN": [
-        "RF"
-      ],
-      "/RFChannelB/LOIP": [
-        "RF"
-      ],
-      "/RFChannelB/OpAmp/IN1N": [
-        "RF"
-      ],
-      "/RFChannelB/OpAmp/IN1P": [
-        "RF"
-      ],
-      "/RFChannelB/OpAmp/IN2N": [
-        "RF"
-      ],
-      "/RFChannelB/OpAmp/IN2P": [
-        "RF"
-      ],
       "Net-(C14-Pad1)": [
         "RF"
       ],
@@ -652,67 +645,16 @@
       "Net-(C47-Pad1)": [
         "RF"
       ],
-      "Net-(C53-Pad1)": [
-        "RF"
-      ],
-      "Net-(C54-Pad1)": [
-        "RF"
-      ],
-      "Net-(C93-Pad1)": [
-        "RF"
-      ],
-      "Net-(C94-Pad1)": [
-        "RF"
-      ],
       "Net-(J1-In)": [
         "RF"
       ],
       "Net-(J2-In)": [
         "RF"
       ],
-      "Net-(J3-In)": [
-        "RF"
-      ],
-      "Net-(J6-In)": [
-        "RF"
-      ],
       "Net-(U1-In)": [
         "RF"
       ],
       "Net-(U1-Out)": [
-        "RF"
-      ],
-      "Net-(U1-RFOUTA_N)": [
-        "RF"
-      ],
-      "Net-(U1-RFOUTA_P)": [
-        "RF"
-      ],
-      "Net-(U1-RFOUTB_N)": [
-        "RF"
-      ],
-      "Net-(U1-RFOUTB_P)": [
-        "RF"
-      ],
-      "Net-(U16-In)": [
-        "RF"
-      ],
-      "Net-(U16-Out)": [
-        "RF"
-      ],
-      "Net-(U17-REFIN)": [
-        "RF"
-      ],
-      "Net-(U17-REFIP)": [
-        "RF"
-      ],
-      "Net-(U18-RF-OUT_DC-IN)": [
-        "RF"
-      ],
-      "Net-(U18-RF_IN)": [
-        "RF"
-      ],
-      "Net-(U19-UNBALANCED-PORT)": [
         "RF"
       ],
       "Net-(U2-REFIN)": [
@@ -727,19 +669,7 @@
       "Net-(U3-RF_IN)": [
         "RF"
       ],
-      "Net-(U4-In)": [
-        "RF"
-      ],
-      "Net-(U4-Out)": [
-        "RF"
-      ],
       "Net-(U4-UNBALANCED-PORT)": [
-        "RF"
-      ],
-      "Net-(U5-REFIN)": [
-        "RF"
-      ],
-      "Net-(U5-REFIP)": [
         "RF"
       ],
       "Net-(U5-RFOUTA_N)": [
@@ -760,19 +690,10 @@
       "Net-(U6-Out)": [
         "RF"
       ],
-      "Net-(U6-RF-OUT_DC-IN)": [
-        "RF"
-      ],
-      "Net-(U6-RF_IN)": [
-        "RF"
-      ],
       "Net-(U7-REFIN)": [
         "RF"
       ],
       "Net-(U7-REFIP)": [
-        "RF"
-      ],
-      "Net-(U7-UNBALANCED-PORT)": [
         "RF"
       ],
       "Net-(U8-RF-OUT_DC-IN)": [
@@ -1014,7 +935,7 @@
       {
         "filename": "2.4GHz.kicad_sch",
         "name": "2.4GHz",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "cb6b4ccd-e51e-4d85-8b69-90fbcc686e21"
       }
     ],
     "used_designators": "U7",
@@ -1023,7 +944,7 @@
   "sheets": [
     [
       "cb6b4ccd-e51e-4d85-8b69-90fbcc686e21",
-      "Root"
+      "2.4GHz"
     ],
     [
       "9c94b6bd-28e7-4cd1-b0c8-1f235f3c21e9",
