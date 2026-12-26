@@ -144,7 +144,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "_Local:TPS7A2033PDBVR"
+		(symbol "Regulator_Linear:AP2112K-3.3"
 			(pin_names
 				(offset 0.254)
 			)
@@ -152,43 +152,25 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "U"
-				(at 15.494 8.636 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "TPS7A2033PDBVR"
-				(at 14.986 6.35 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "DBV0005A-IPC_A"
-				(at 0 0 0)
+				(at -5.08 5.715 0)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
-					(hide yes)
+					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/tps7a20"
-				(at 0 0 0)
+			(property "Value" "AP2112K-3.3"
+				(at 0 5.715 0)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
-					(hide yes)
+					(justify left)
 				)
 			)
-			(property "Description" ""
-				(at 0 0 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -196,7 +178,16 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "TI"
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
 				(at 0 0 0)
 				(effects
 					(font
@@ -205,7 +196,7 @@
 					(hide yes)
 				)
 			)
-			(property "Part Number" "TPS7A2033PDBVR"
+			(property "ki_keywords" "linear regulator ldo fixed positive"
 				(at 0 0 0)
 				(effects
 					(font
@@ -214,7 +205,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "TPS7A2033PDBVR"
+			(property "ki_fp_filters" "SOT?23?5*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -223,68 +214,24 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "DBV0005A-IPC_A DBV0005A-IPC_B DBV0005A-IPC_C DBV0005A-MFG"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TPS7A2033PDBVR_0_1"
-				(polyline
-					(pts
-						(xy 5.08 5.08) (xy 5.08 -12.7)
-					)
+			(symbol "AP2112K-3.3_0_1"
+				(rectangle
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
 					(stroke
-						(width 0.2032)
+						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 -12.7) (xy 25.4 -12.7)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 25.4 5.08) (xy 5.08 5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 25.4 -12.7) (xy 25.4 5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "AP2112K-3.3_1_1"
 				(pin power_in line
-					(at 0 0 0)
-					(length 5.08)
-					(name "IN"
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -300,8 +247,8 @@
 					)
 				)
 				(pin input line
-					(at 0 -5.08 0)
-					(length 5.08)
+					(at -7.62 0 0)
+					(length 2.54)
 					(name "EN"
 						(effects
 							(font
@@ -317,27 +264,9 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 0 -10.16 0)
-					(length 5.08)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
-					(at 30.48 -10.16 180)
-					(length 5.08)
+					(at 0 -7.62 90)
+					(length 2.54)
 					(name "GND"
 						(effects
 							(font
@@ -353,12 +282,29 @@
 						)
 					)
 				)
-			)
-			(symbol "TPS7A2033PDBVR_1_1"
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin power_out line
-					(at 30.48 0 180)
-					(length 5.08)
-					(name "OUT"
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -384,26 +330,34 @@
 		(uuid "2a29db64-ee0f-4793-9d48-274813680f14")
 	)
 	(junction
+		(at 83.82 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3cea0fb7-1367-4856-b1af-faae70f773bf")
+	)
+	(junction
 		(at 137.16 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "84ebdf45-e465-46b0-bcef-653f66b9e2be")
 	)
 	(junction
+		(at 105.41 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b61e415d-7e13-4ac2-b0c7-d41dd76dfe65")
+	)
+	(junction
 		(at 97.79 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a04b29cc-188a-4267-b642-04a979a76ec8")
+		(uuid "e1594f2b-79cc-4054-849d-94b172f357c3")
 	)
 	(junction
 		(at 137.16 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fff3204a-4364-4008-9e27-43d3701dcfb4")
-	)
-	(no_connect
-		(at 97.79 110.49)
-		(uuid "0e5006f7-d503-4daa-8a95-2dc628b3b16f")
 	)
 	(wire
 		(pts
@@ -437,6 +391,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 100.33) (xy 137.16 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "476f52c5-3127-4e31-a05d-0d3fbfdd566c")
+	)
+	(wire
+		(pts
 			(xy 76.2 100.33) (xy 83.82 100.33)
 		)
 		(stroke
@@ -447,13 +411,13 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 110.49) (xy 128.27 110.49)
+			(xy 105.41 110.49) (xy 137.16 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "69f2d184-c1f5-439f-908f-392e8cbc3431")
+		(uuid "7db3bb06-811e-4135-b06e-d8eb666e5d74")
 	)
 	(wire
 		(pts
@@ -467,13 +431,23 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 100.33) (xy 137.16 100.33)
+			(xy 97.79 100.33) (xy 97.79 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "961e3983-bef8-4bf9-8958-8a588daa53c8")
+		(uuid "8cd0f56d-17c3-4647-9149-9c0c93b91e49")
+	)
+	(wire
+		(pts
+			(xy 83.82 110.49) (xy 105.41 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f6bfa28-a08c-4d0e-a181-71d6aa888870")
 	)
 	(wire
 		(pts
@@ -484,16 +458,6 @@
 			(type default)
 		)
 		(uuid "a4c245da-edd3-4ad6-9d4f-2ac17f2e9a5f")
-	)
-	(wire
-		(pts
-			(xy 97.79 100.33) (xy 97.79 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac8c407a-b47f-4072-aa5d-8bf92fe45054")
 	)
 	(wire
 		(pts
@@ -697,53 +661,33 @@
 		)
 	)
 	(symbol
-		(lib_id "_Local:TPS7A2033PDBVR")
-		(at 97.79 100.33 0)
+		(lib_id "Regulator_Linear:AP2112K-3.3")
+		(at 105.41 102.87 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "19505f4a-bc63-47b4-8018-6eed5dc1f370")
-		(property "Reference" "U14"
-			(at 113.03 90.17 0)
+		(uuid "6206f567-87ac-4014-8cea-3888d0b5d88b")
+		(property "Reference" "U20"
+			(at 105.41 93.345 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "TPS7A2033PDBVR"
-			(at 113.03 92.71 0)
+		(property "Value" "AP2112K-3.3"
+			(at 105.41 95.885 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "_Local:DBV0005A-IPC_A"
-			(at 97.79 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps7a20"
-			(at 97.79 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 97.79 100.33 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 105.41 94.615 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -751,8 +695,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "TI"
-			(at 97.79 100.33 0)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+			(at 105.41 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -760,8 +704,8 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "TPS7A2033PDBVR"
-			(at 97.79 100.33 0)
+		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+			(at 105.41 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -769,37 +713,55 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "f32c1074-dec9-45a4-a1a0-bb812c6cca7c")
+		(property "Manufacturer" "Diodes"
+			(at 105.41 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Number" "AP2112K-3.3"
+			(at 105.41 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "5"
-			(uuid "bfbf5ab2-269b-47be-b176-153dcff284f5")
+			(uuid "db6ffe61-d433-4611-bfb8-dc1aec0de7e7")
+		)
+		(pin "1"
+			(uuid "44112b29-42e5-4a7f-bb6b-cc32c1bcfd63")
 		)
 		(pin "4"
-			(uuid "08022dbf-6a77-401d-9e70-d5bd0162923c")
-		)
-		(pin "3"
-			(uuid "4395c6cb-7e24-47d3-8e87-f774d324dc9f")
+			(uuid "9de49296-f8d5-4551-87bf-9836dc4e526b")
 		)
 		(pin "2"
-			(uuid "ca0ffdd5-eff0-47e2-b34f-8bea91af0a08")
+			(uuid "7dac29ff-02e7-4dbd-8d69-32bced23ca18")
+		)
+		(pin "3"
+			(uuid "a75722ee-9b00-46db-8521-61c8e6ba1a75")
 		)
 		(instances
 			(project "2.4GHz"
 				(path "/cb6b4ccd-e51e-4d85-8b69-90fbcc686e21/8467f607-9cb8-4a34-b662-0cd9dde6c77c"
-					(reference "U16")
+					(reference "U22")
 					(unit 1)
 				)
 				(path "/cb6b4ccd-e51e-4d85-8b69-90fbcc686e21/8a7db5c6-1d28-4c4c-9f2a-058ab99ab9af"
-					(reference "U15")
+					(reference "U21")
 					(unit 1)
 				)
 				(path "/cb6b4ccd-e51e-4d85-8b69-90fbcc686e21/ac2f4ea4-3a0e-4147-970d-34d5bd17bc89"
-					(reference "U17")
+					(reference "U23")
 					(unit 1)
 				)
 				(path "/cb6b4ccd-e51e-4d85-8b69-90fbcc686e21/c9ce3889-b5ab-4710-a3ea-7e74bf23a43b"
-					(reference "U14")
+					(reference "U20")
 					(unit 1)
 				)
 			)
