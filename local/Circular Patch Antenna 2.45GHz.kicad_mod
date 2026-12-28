@@ -7,7 +7,7 @@
 		(at 0 -0.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "df49a32c-3e1e-4748-aaf2-0afbe9bf90df")
+		(uuid "1a253c51-e78b-45b9-a23c-78e383add78b")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "4ecf2a52-2320-423b-86c9-415b7f404563")
+		(uuid "20817a9f-1733-4d00-b55c-187591c63898")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7c5edfa5-ef70-4229-b870-303169c11273")
+		(uuid "2e0c3c1f-9d39-47c9-bf67-4066b0b5a35f")
 		(effects
 			(font
 				(size 1 1)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "69ad4a77-ad99-42b3-bf13-bf332ce737ed")
+		(uuid "a1187731-4a16-428d-a566-aba9b848777a")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +64,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "54d0ceee-be2f-4c90-b8dd-e4588d36b6bc")
+		(uuid "99e01e95-b9ce-4965-9edd-edb4b7318555")
 	)
 	(fp_circle
 		(center 0 0)
@@ -75,7 +75,7 @@
 		)
 		(fill no)
 		(layer "B.SilkS")
-		(uuid "a1c33bc6-ca80-4e21-8c83-222107cef26a")
+		(uuid "08a2716d-36d6-4c84-a3d1-9de56122a47c")
 	)
 	(fp_line
 		(start -9 0)
@@ -85,7 +85,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "362a374d-1a5d-49bc-aa1f-18d8607dea2e")
+		(uuid "26c1b37b-f4cb-4554-80fb-b770ab01b5ea")
 	)
 	(fp_line
 		(start 0 34)
@@ -95,7 +95,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "1ec05200-a029-4eba-9421-025acce316f4")
+		(uuid "000d9e9f-6c81-4a15-9bce-6bcfe85a0726")
 	)
 	(fp_arc
 		(start -9 0)
@@ -106,13 +106,13 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "679e5cdf-cf3b-4fb5-b42b-baee8df7cddd")
+		(uuid "1796a773-9b00-4339-bf25-85b72c191d47")
 	)
 	(fp_text user "https://www.vinoth.org/rf-calculators/circular-patch-antenna-calculator#"
 		(at -29.5 -26 0)
 		(unlocked yes)
 		(layer "Cmts.User")
-		(uuid "dbbe45b0-5205-42a5-98e4-a0ea343df900")
+		(uuid "c6874778-4aff-47eb-85cd-31595a77fbab")
 		(effects
 			(font
 				(size 1 1)
@@ -125,7 +125,7 @@
 		(at -29.5 -23.5 0)
 		(unlocked yes)
 		(layer "Cmts.User")
-		(uuid "ff50d6f9-fef0-40ae-a5a4-a8e68fbb386f")
+		(uuid "768f1dc8-23e6-49b3-9e3c-e1527edc9c89")
 		(effects
 			(font
 				(size 1 1)
@@ -138,7 +138,7 @@
 		(at 32.5 -10.5 0)
 		(unlocked yes)
 		(layer "Cmts.User")
-		(uuid "37027f21-f2c0-40e7-97f6-50b87fa7f1a9")
+		(uuid "a014c083-46f4-434a-815f-2b04c900fc9d")
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -152,7 +152,7 @@
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "19515eab-5ab6-4579-8aae-985ca63d9cdd")
+		(uuid "643b06c5-f507-4538-b028-29279fc20aa7")
 		(effects
 			(font
 				(size 1 1)
@@ -163,14 +163,14 @@
 	(pad "1" smd circle
 		(at 0 0)
 		(size 16.41884 16.41884)
-		(layers "F.Cu")
-		(uuid "0754049a-d0aa-4db8-a7c8-691b4d442cae")
+		(layers "F.Cu" "F.Mask")
+		(uuid "2c6ad3a8-bda2-4dc4-b788-a4c0d9502ec8")
 	)
 	(pad "1" smd rect
 		(at 0 20.75)
 		(size 0.468917 27)
 		(layers "F.Cu")
-		(uuid "b322a48c-39f8-4d52-aec1-ee6fd4e0a62f")
+		(uuid "00e00982-0a4a-49cf-94ad-168659c6d62b")
 	)
 	(pad "1" thru_hole circle
 		(at 0 34.17854)
@@ -178,13 +178,13 @@
 		(drill 0.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "a30077b4-4134-4b7c-8995-cbb7bae0c827")
+		(uuid "d182c040-497e-44b9-b194-c01dd850f652")
 	)
 	(pad "2" smd circle
 		(at 0 0)
 		(size 34.17854 34.17854)
 		(layers "B.Cu")
-		(uuid "9dea5d8a-506a-4aa4-bb15-6915fb84e04d")
+		(uuid "f60e6cb8-1c21-4639-8b80-824ea2e82ebf")
 	)
 	(embedded_fonts no)
 )

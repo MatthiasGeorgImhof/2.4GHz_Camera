@@ -300,60 +300,33 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "_Local:HMC241AQS16ETR"
-			(pin_names
-				(offset 0.254)
-			)
+		(symbol "RF_Switch:SKY13575-639LF"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 20.32 10.16 0)
+				(at -6.35 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "HMC241AQS16ETR"
-				(at 20.32 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
 				)
 			)
-			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/hmc241aqs16e.pdf"
-				(at 0 0 0)
+			(property "Value" "SKY13575-639LF"
+				(at 10.16 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Footprint" "RF:Skyworks_SKY13575_639LF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -364,7 +337,7 @@
 					)
 				)
 			)
-			(property "Part Number" "HMC241AQS16ETR"
+			(property "Datasheet" "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Products/2201-2300/SKY13575_639LF_203270D.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -375,7 +348,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Analog"
+			(property "Description" "SP4T 100MHz-6GHz absorptive switch, 50 Ohm, QFN-14"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -386,7 +359,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "HMC241AQS16ETR"
+			(property "ki_keywords" "rf switch sp4t absorptive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -397,7 +370,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "HMC241AQS16ETR_ADI HMC241AQS16ETR_ADI-M HMC241AQS16ETR_ADI-L"
+			(property "ki_fp_filters" "*SKY13575?639LF*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -408,79 +381,24 @@
 					)
 				)
 			)
-			(symbol "HMC241AQS16ETR_0_1"
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 -22.86)
-					)
+			(symbol "SKY13575-639LF_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
 					(stroke
-						(width 0.127)
+						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy 7.62 -22.86) (xy 33.02 -22.86)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 -22.86) (xy 33.02 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "SKY13575-639LF_1_1"
 				(pin power_in line
-					(at 0 -17.78 0)
-					(length 7.62)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "HMC241AQS16ETR_1_1"
-				(pin output line
-					(at 0 0 0)
-					(length 7.62)
-					(name "RFC"
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -495,10 +413,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "GND"
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "RFC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -513,9 +431,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -5.08 0)
-					(length 7.62)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -531,10 +450,11 @@
 						)
 					)
 				)
-				(pin input line
-					(at 0 -7.62 0)
-					(length 7.62)
-					(name "RF4"
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -549,10 +469,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -10.16 0)
-					(length 7.62)
-					(name "GND"
+				(pin passive line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "RF4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -567,10 +487,11 @@
 						)
 					)
 				)
-				(pin input line
-					(at 0 -12.7 0)
-					(length 7.62)
-					(name "RF3"
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -585,10 +506,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -15.24 0)
-					(length 7.62)
-					(name "GND"
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "RF3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -604,9 +525,27 @@
 					)
 				)
 				(pin input line
-					(at 40.64 -17.78 180)
-					(length 7.62)
-					(name "B"
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "VC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "VC2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -621,10 +560,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at 40.64 -15.24 180)
-					(length 7.62)
-					(name "A"
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VDD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -639,9 +578,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at 40.64 -12.7 180)
-					(length 7.62)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -657,9 +597,9 @@
 						)
 					)
 				)
-				(pin input line
-					(at 40.64 -10.16 180)
-					(length 7.62)
+				(pin passive line
+					(at 10.16 2.54 180)
+					(length 2.54)
 					(name "RF2"
 						(effects
 							(font
@@ -675,9 +615,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 40.64 -7.62 180)
-					(length 7.62)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -693,9 +634,9 @@
 						)
 					)
 				)
-				(pin input line
-					(at 40.64 -5.08 180)
-					(length 7.62)
+				(pin passive line
+					(at 10.16 5.08 180)
+					(length 2.54)
 					(name "RF1"
 						(effects
 							(font
@@ -711,9 +652,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 40.64 -2.54 180)
-					(length 7.62)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -729,37 +671,19 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 40.64 0 180)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
 			(embedded_fonts no)
 		)
 	)
 	(junction
-		(at 129.54 103.505)
+		(at 138.43 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0d0f501e-8c42-421b-8d21-e048d168cf63")
+		(uuid "46d55df8-a441-48ec-9414-caedc560d207")
 	)
 	(wire
 		(pts
-			(xy 121.92 103.505) (xy 129.54 103.505)
+			(xy 130.81 66.04) (xy 138.43 66.04)
 		)
 		(stroke
 			(width 0)
@@ -769,7 +693,27 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 112.395) (xy 129.54 111.76)
+			(xy 138.43 66.04) (xy 148.59 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "702f693c-cdb8-4e19-8fa5-1640ce4a4b4c")
+	)
+	(wire
+		(pts
+			(xy 148.59 66.04) (xy 148.59 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8058f768-541b-413f-a16c-9b9c2451386c")
+	)
+	(wire
+		(pts
+			(xy 138.43 74.93) (xy 138.43 73.66)
 		)
 		(stroke
 			(width 0)
@@ -779,17 +723,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 103.505) (xy 129.54 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f48979d-869a-4abe-b960-1fb0d2b01678")
-	)
-	(wire
-		(pts
-			(xy 121.92 112.395) (xy 121.92 111.76)
+			(xy 130.81 74.93) (xy 130.81 73.66)
 		)
 		(stroke
 			(width 0)
@@ -799,7 +733,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 103.505) (xy 170.18 103.505)
+			(xy 132.08 90.17) (xy 138.43 90.17)
 		)
 		(stroke
 			(width 0)
@@ -809,17 +743,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 104.14) (xy 121.92 103.505)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6d0eee7-27e2-4cb6-a517-e6a7fe3b2272")
-	)
-	(wire
-		(pts
-			(xy 176.53 100.965) (xy 170.18 100.965)
+			(xy 132.08 87.63) (xy 138.43 87.63)
 		)
 		(stroke
 			(width 0)
@@ -829,7 +753,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 112.395) (xy 129.54 112.395)
+			(xy 130.81 74.93) (xy 138.43 74.93)
 		)
 		(stroke
 			(width 0)
@@ -839,7 +763,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 121.92 112.395 180)
+		(at 130.81 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -848,42 +772,20 @@
 		)
 		(uuid "0adc3bbf-232e-4d58-9bd8-d95bf4403a16")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "A0"
 		(shape input)
-		(at 129.54 100.965 180)
+		(at 124.46 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
-		)
-		(uuid "1cb4350b-0eaa-4411-a785-599839390af6")
-	)
-	(hierarchical_label "A0"
-		(shape input)
-		(at 184.15 100.965 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
 		)
 		(uuid "2cf9197a-c5c2-47a5-9a91-1e8d32f72b4a")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 129.54 88.265 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "45117668-0d31-4f83-a52e-265818f0a26d")
-	)
 	(hierarchical_label "RF1"
 		(shape input)
-		(at 170.18 90.805 0)
+		(at 158.75 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -894,7 +796,7 @@
 	)
 	(hierarchical_label "VCC"
 		(shape input)
-		(at 121.92 103.505 180)
+		(at 130.81 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -905,51 +807,29 @@
 	)
 	(hierarchical_label "RF4"
 		(shape input)
-		(at 129.54 93.345 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5a367d44-3116-4dea-aeb3-e7e406fd470e")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 129.54 90.805 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "61c72c2e-69df-439a-b401-8dc27e6062af")
-	)
-	(hierarchical_label "A1"
-		(shape input)
-		(at 184.15 103.505 0)
+		(at 158.75 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
+		)
+		(uuid "5a367d44-3116-4dea-aeb3-e7e406fd470e")
+	)
+	(hierarchical_label "A1"
+		(shape input)
+		(at 124.46 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
 		(uuid "63b61872-a060-43be-b91a-152f63c6ae08")
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 170.18 88.265 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "69fcc749-ebd8-4ffe-a3d8-c7bb822565f0")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 170.18 85.725 0)
+		(at 148.59 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -958,42 +838,20 @@
 		)
 		(uuid "6ae072e3-a34f-48fb-a09f-867f4311c07d")
 	)
-	(hierarchical_label "GND"
+	(hierarchical_label "RF3"
 		(shape input)
-		(at 170.18 93.345 0)
+		(at 158.75 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "7a0b8dcb-901e-4549-bac0-fba6cf9844a5")
-	)
-	(hierarchical_label "RF3"
-		(shape input)
-		(at 129.54 98.425 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
 		(uuid "86f1c4d3-dbba-481a-a79e-58972720f5ad")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 129.54 95.885 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "952b4dc7-9800-4c46-972b-c69f5b17499d")
 	)
 	(hierarchical_label "RF"
 		(shape output)
-		(at 129.54 85.725 180)
+		(at 138.43 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1002,20 +860,9 @@
 		)
 		(uuid "ade41f99-3f0b-49a8-aee4-4186f7506986")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 170.18 98.425 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c8957ac5-7cd2-4d87-829a-65c26e58b601")
-	)
 	(hierarchical_label "RF2"
 		(shape input)
-		(at 170.18 95.885 0)
+		(at 158.75 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1026,7 +873,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 121.92 107.95 0)
+		(at 130.81 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1036,7 +883,7 @@
 		(dnp no)
 		(uuid "114e993f-fd6a-45a8-bf45-8833382a7ba5")
 		(property "Reference" "C2"
-			(at 116.84 107.315 0)
+			(at 125.73 69.215 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1047,7 +894,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 116.84 109.855 0)
+			(at 125.73 71.755 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1058,7 +905,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 122.8852 111.76 0)
+			(at 131.7752 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1069,7 +916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 107.95 0)
+			(at 130.81 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1080,7 +927,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 121.92 107.95 0)
+			(at 130.81 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1107,8 +954,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 180.34 103.505 90)
-		(mirror x)
+		(at 128.27 90.17 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1118,7 +964,7 @@
 		(dnp no)
 		(uuid "11bcd3d2-3a41-4bbe-ab55-d9577916d500")
 		(property "Reference" "R2"
-			(at 180.34 109.22 90)
+			(at 128.27 95.885 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1128,7 +974,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 180.34 106.68 90)
+			(at 128.27 93.345 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1138,7 +984,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 180.34 101.727 90)
+			(at 128.27 88.392 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1149,7 +995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 103.505 0)
+			(at 128.27 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1160,7 +1006,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 180.34 103.505 0)
+			(at 128.27 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1187,7 +1033,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 129.54 107.95 0)
+		(at 138.43 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1197,7 +1043,7 @@
 		(dnp no)
 		(uuid "1d580559-1afa-48be-bf9d-f8126b23c232")
 		(property "Reference" "C1"
-			(at 132.715 107.315 0)
+			(at 141.605 69.215 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1208,7 +1054,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 132.715 109.855 0)
+			(at 141.605 71.755 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1219,7 +1065,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 130.5052 111.76 0)
+			(at 139.3952 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1230,7 +1076,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 107.95 0)
+			(at 138.43 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1241,7 +1087,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 129.54 107.95 0)
+			(at 138.43 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1267,8 +1113,8 @@
 		)
 	)
 	(symbol
-		(lib_id "_Local:HMC241AQS16ETR")
-		(at 129.54 85.725 0)
+		(lib_id "RF_Switch:SKY13575-639LF")
+		(at 148.59 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1277,53 +1123,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "63bc68bd-b308-473b-a732-e21c12c01380")
-		(property "Reference" "U1"
-			(at 149.86 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "HMC241AQS16ETR"
-			(at 149.86 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
-			(at 129.54 85.725 0)
-			(hide yes)
+		(uuid "bec61631-ccd9-43f1-9e9d-cfbfe7a38cab")
+		(property "Reference" "U2"
+			(at 150.7333 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
+				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/hmc241aqs16e.pdf"
-			(at 129.54 85.725 0)
-			(hide yes)
+		(property "Value" "SKY13575-639LF"
+			(at 150.7333 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
+				(justify left)
 			)
 		)
-		(property "Description" ""
-			(at 129.54 85.725 0)
+		(property "Footprint" "RF:Skyworks_SKY13575_639LF"
+			(at 148.59 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1333,8 +1157,8 @@
 				)
 			)
 		)
-		(property "Part Number" "HMC241AQS16ETR"
-			(at 129.54 85.725 0)
+		(property "Datasheet" "https://www.skyworksinc.com/-/media/D84D9A95F4944A0FA35B6A00535A4D53.pdf"
+			(at 148.59 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1344,8 +1168,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Analog"
-			(at 129.54 85.725 0)
+		(property "Description" "SP4T 100MHz-6GHz absorptive switch, 50 Ohm, QFN-14"
+			(at 148.59 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1354,59 +1178,56 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "13"
-			(uuid "e4a87666-b099-4fd4-9cda-d3db9c39a78e")
-		)
-		(pin "14"
-			(uuid "f7113e8c-b9c1-4274-b77c-386000c4a401")
-		)
-		(pin "12"
-			(uuid "660b3719-c80d-4b85-a0dd-78d8dbc9051c")
-		)
-		(pin "7"
-			(uuid "42f465a6-a76e-4f0c-bf00-b47477a16af2")
-		)
-		(pin "15"
-			(uuid "ca280c96-493d-44e7-b2ec-56b073cdaf47")
-		)
-		(pin "10"
-			(uuid "91893f67-3e07-48e1-bd26-070805bd998f")
-		)
-		(pin "16"
-			(uuid "73071a45-b005-4b05-aa87-d93306e4284f")
 		)
 		(pin "9"
-			(uuid "277570e3-699e-4618-89fa-4d9642219b05")
+			(uuid "d2506878-cd35-49dc-aced-b529070ff68e")
+		)
+		(pin "7"
+			(uuid "2d8576a9-4647-409a-9f27-b0bf80397114")
+		)
+		(pin "13"
+			(uuid "8b09af21-7feb-4b29-8509-958e032b67b3")
+		)
+		(pin "12"
+			(uuid "1c8b4197-be6b-4bcd-b8f4-ed698b252256")
 		)
 		(pin "11"
-			(uuid "817ae668-7d2a-4944-b234-7850f1d60f29")
+			(uuid "2927b3b3-9b46-4c39-acd6-be9e5ad90383")
+		)
+		(pin "10"
+			(uuid "e6d0b104-ddae-44d7-b68e-fe3448c13c0b")
 		)
 		(pin "8"
-			(uuid "fd98e33d-d013-4f4b-b228-e74e7287c922")
-		)
-		(pin "1"
-			(uuid "f526b943-fcb4-4676-8bee-7ec6bea4a789")
-		)
-		(pin "5"
-			(uuid "67b8de95-376c-4836-9583-973b32437095")
-		)
-		(pin "3"
-			(uuid "a6318491-1158-4b30-9a7d-fc2bffc7c943")
-		)
-		(pin "4"
-			(uuid "fc62039a-b363-4f64-a37b-ac6cca196aad")
-		)
-		(pin "2"
-			(uuid "d5172a7a-6ee7-42a8-bc3b-26c8c13855a8")
+			(uuid "12805a50-ea94-4274-a4e2-73aa30b97d1d")
 		)
 		(pin "6"
-			(uuid "f1ae427c-2bc8-4bae-9e60-74bcc7d5e027")
+			(uuid "fcd82139-775d-4d42-a484-e67ab23e8734")
+		)
+		(pin "5"
+			(uuid "021e4bac-b39b-42ad-b174-cb416a96aa98")
+		)
+		(pin "4"
+			(uuid "0dd8b032-4ac0-471f-956e-b1a6e8621dc6")
+		)
+		(pin "3"
+			(uuid "6c1b68ce-b8c2-4d86-8158-043227ed4ff6")
+		)
+		(pin "2"
+			(uuid "9d495a26-3c23-4cbe-9ac1-e034bfc86019")
+		)
+		(pin "14"
+			(uuid "b215db39-c920-40be-bac4-be282525dca7")
+		)
+		(pin "1"
+			(uuid "50c8d3b5-534e-440a-a038-29b40b0ade2c")
+		)
+		(pin "15"
+			(uuid "d7393a6d-f03b-49e5-bafe-6627f36e26d0")
 		)
 		(instances
 			(project "AntennaPatch"
 				(path "/18da20bf-57e1-4680-8cee-742d7800bf00/e1b79b6a-86ed-4232-92a3-f8c09ee835e7"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -1414,7 +1235,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 180.34 100.965 90)
+		(at 128.27 87.63 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1425,7 +1247,7 @@
 		(fields_autoplaced yes)
 		(uuid "e468e3da-5a14-4bb7-81d4-12a8205d5ae6")
 		(property "Reference" "R1"
-			(at 180.34 95.25 90)
+			(at 128.27 81.915 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1435,7 +1257,7 @@
 			)
 		)
 		(property "Value" "22"
-			(at 180.34 97.79 90)
+			(at 128.27 84.455 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1445,7 +1267,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 180.34 102.743 90)
+			(at 128.27 89.408 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1456,7 +1278,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 100.965 0)
+			(at 128.27 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1467,7 +1289,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 180.34 100.965 0)
+			(at 128.27 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
